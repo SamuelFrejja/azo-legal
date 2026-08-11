@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,13 +22,13 @@
     }
     .split-bg .cyan { flex: 1; background: #00E5FF; }
     .split-bg .pink { flex: 1; background: #FF0080; }
-    
+
     .container {
       max-width: 780px;
       margin: 0 auto;
       padding: 40px 20px 60px;
     }
-    
+
     .hero {
       background: #0D0D0D;
       border-radius: 24px;
@@ -64,14 +65,14 @@
       font-size: 14px;
       margin-top: 12px;
     }
-    
+
     .content {
       background: #fff;
       color: #0D0D0D;
       border-radius: 24px;
       padding: 40px 30px;
     }
-    
+
     h2 {
       color: #0D0D0D;
       font-size: 22px;
@@ -109,6 +110,29 @@
       font-weight: 700;
       margin: 16px 0;
     }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th {
+      text-align: left;
+      background: #0D0D0D;
+      color: #FFEB3B;
+      padding: 10px 12px;
+      font-weight: 900;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+    th:first-child { border-radius: 8px 0 0 0; }
+    th:last-child { border-radius: 0 8px 0 0; }
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #eee;
+      color: #333;
+      vertical-align: top;
+    }
     .contact {
       background: #FFEB3B;
       padding: 20px;
@@ -121,7 +145,7 @@
       font-weight: 900;
       text-decoration: none;
     }
-    
+
     footer {
       text-align: center;
       color: #fff;
@@ -146,83 +170,105 @@
       <div class="logo">AZO</div>
       <div class="kicker">⚡ SPARKS EDITION</div>
       <h1>PRIVACY POLICY</h1>
-      <div class="subtitle">Effective Date: July 26, 2026 · Last Updated: July 26, 2026</div>
+      <div class="subtitle">Effective Date: August 10, 2026 · Last Updated: August 10, 2026</div>
     </div>
 
     <div class="content">
       <h2>Introduction</h2>
-      <p>AZO ("we", "our", "us") operates a social culture-battle app where users vote on head-to-head debates, create battles, follow users, earn tier badges, and can earn real money as creators. This Privacy Policy explains how we collect, use, share, and protect your information.</p>
+      <p>AZO ("we", "our", "us") operates a social culture-battle app where users vote on head-to-head debates, create battles, follow other users, and use a virtual currency called Sparks. This Privacy Policy explains what information we collect, how we use it, who we share it with, and what control you have over it.</p>
       <p>By using AZO, you agree to this Privacy Policy. If you don't agree, please don't use the app.</p>
 
       <h2>1. Information We Collect</h2>
-      
+
       <h3>a) Account Information</h3>
-      <p>When you sign up, we collect your email address, chosen username, and password (encrypted). We do not sell your email address to third parties.</p>
-      
-      <h3>b) User-Generated Content</h3>
-      <p>We collect battles you create (titles, categories, images), comments, votes, follows, bio text, and profile settings. This content is visible to other users based on your privacy settings.</p>
-      
-      <h3>c) Sparks Purchases</h3>
-      <p>When you buy Sparks or make other in-app purchases, we collect transaction details (amount, product ID, timestamp). Payment processing is handled by Apple App Store or Google Play — <strong>we NEVER see or store your credit card information</strong>.</p>
-      
-      <h3>d) Creator Payout Information (Verified+ tier)</h3>
-      <p>If you become a Verified creator (1,000+ followers) and cash out earnings, we collect: PayPal email OR bank account details, full legal name, mailing address, and tax identification information (SSN, EIN, or foreign equivalent) as required by law. This is processed by Stripe Connect (our secure payment partner) and only used for tax reporting and payouts.</p>
-      
-      <h3>e) Usage Data</h3>
-      <p>We collect information about how you use AZO: which battles you vote on, features you interact with, crashes and errors (via Sentry), and general session data.</p>
-      
+      <p>When you sign up we collect your <strong>email address</strong>, a <strong>username</strong> you choose, and a <strong>password</strong>, which is stored only in hashed form — we never see or store your plain password.</p>
+      <p>We also collect your <strong>date of birth</strong> to confirm you meet our minimum age requirement of 13. Your date of birth is never shown to other users.</p>
+
+      <h3>b) Profile Information</h3>
+      <p>Optionally, you may add a bio, a profile picture, and set your account to private. These are visible to other users according to your privacy settings.</p>
+
+      <h3>c) User-Generated Content and Activity</h3>
+      <p>We collect the battles you create (titles, categories, images), your votes, comments, and who you follow. This content is visible to other users based on your privacy settings.</p>
+
+      <h3>d) Sparks and Purchase Information</h3>
+      <p>When you buy Sparks we record the transaction: the product purchased, the amount of Sparks credited, a store transaction identifier, and a timestamp. We also keep a record of how you spend Sparks inside the app.</p>
+      <div class="highlight">Payment is handled entirely by the Apple App Store. We never see or store your credit card, debit card, or bank details.</div>
+
+      <h3>e) Diagnostic and Usage Data</h3>
+      <p>We collect crash reports and error logs to find and fix problems, along with general information about how features are used. This is processed by Sentry on our behalf.</p>
+
       <h3>f) Device Information</h3>
-      <p>We collect device type, operating system version, IP address, and general geographic location (country/region only, never precise location).</p>
+      <p>We collect device type, operating system version, IP address, and approximate region derived from it. <strong>We do not collect precise GPS location.</strong></p>
+
+      <h3>g) Advertising Identifier (only if you allow it)</h3>
+      <p>On iOS, AZO asks for your permission before accessing your device's advertising identifier (IDFA), using Apple's App Tracking Transparency prompt. <strong>If you decline, we do not access it, and AZO works exactly the same.</strong> You can change this at any time in iOS Settings → Privacy &amp; Security → Tracking.</p>
 
       <h2>2. How We Use Your Information</h2>
       <ul>
-        <li>Provide and improve AZO</li>
-        <li>Process Spark purchases and creator payouts</li>
-        <li>Enable social features (follow, comment, share)</li>
-        <li>Calculate tier rankings and creator earnings</li>
-        <li>Prevent fraud, abuse, and violations of Terms</li>
-        <li>Comply with tax reporting and legal obligations</li>
-        <li>Send transaction receipts and important account updates</li>
+        <li>Operate AZO and provide the features you use</li>
+        <li>Create and secure your account</li>
+        <li>Verify that you meet the minimum age requirement</li>
+        <li>Credit and track Sparks purchases and spending</li>
+        <li>Enable social features such as following, commenting, and voting</li>
+        <li>Detect and prevent fraud, vote manipulation, and abuse</li>
+        <li>Diagnose crashes and improve stability</li>
+        <li>Send important account and transaction notices</li>
+        <li>Comply with legal obligations</li>
       </ul>
 
-      <h2>3. Sharing Your Information</h2>
-      <p>We share your information only with:</p>
-      <ul>
-        <li>Other AZO users (public battles, comments, tier badges)</li>
-        <li>Supabase (our database and authentication provider)</li>
-        <li>Apple App Store & Google Play (payment processing)</li>
-        <li>Stripe Connect (creator payouts and tax reporting)</li>
-        <li>Sentry (crash and error monitoring)</li>
-        <li>Government tax authorities (for creator earnings over $600/year in the US)</li>
-      </ul>
+      <h2>3. Who We Share Information With</h2>
+      <p>We use a small number of service providers to run AZO. Each receives only what it needs:</p>
+
+      <table>
+        <tr><th>Provider</th><th>What it handles</th></tr>
+        <tr><td><strong>Supabase</strong></td><td>Database and account authentication — stores your account, content, and Sparks balance</td></tr>
+        <tr><td><strong>Apple App Store</strong></td><td>Processes all payments and issues receipts</td></tr>
+        <tr><td><strong>RevenueCat</strong></td><td>Validates purchase receipts and tells our servers to credit your Sparks</td></tr>
+        <tr><td><strong>Sentry</strong></td><td>Crash and error reporting</td></tr>
+        <tr><td><strong>Cloudflare</strong></td><td>Domain and support email delivery</td></tr>
+      </table>
+
+      <p>We also share content publicly within AZO — your username, profile picture, bio, battles, comments, and votes are visible to other users according to your privacy settings.</p>
+      <p>We may disclose information if required by law, or to protect the rights, safety, or property of AZO, our users, or the public.</p>
+
       <div class="highlight">We do NOT sell your personal information to advertisers or data brokers.</div>
 
       <h2>4. Your Rights and Choices</h2>
       <ul>
-        <li><strong>Access:</strong> View your profile, battles, and Spark balance anytime in Settings.</li>
-        <li><strong>Update:</strong> Edit your bio, username, and privacy settings.</li>
-        <li><strong>Delete:</strong> Delete your account and all data via Profile → Delete My Account.</li>
-        <li>Sparks are non-refundable and non-transferable after purchase, per Apple/Google terms.</li>
-        <li>Pending creator earnings under $15 are forfeited upon account deletion.</li>
-        <li><strong>GDPR / CCPA:</strong> Contact privacy@azo.app for data export or specific rights.</li>
+        <li><strong>Access:</strong> View your profile, battles, Sparks balance, and transaction history at any time in the app.</li>
+        <li><strong>Update:</strong> Edit your username, bio, profile picture, and privacy settings.</li>
+        <li><strong>Delete:</strong> Delete your account and its data from within the app via <strong>Profile → Delete My Account</strong>. No email or request form is required.</li>
+        <li><strong>Tracking:</strong> Allow or refuse the advertising identifier prompt, and change your choice later in iOS Settings.</li>
+        <li><strong>Refunds:</strong> Sparks purchases are handled by Apple. Refund requests must go through Apple, not AZO.</li>
       </ul>
+      <p>If you are in the EU, UK, California, or another region with specific data rights, you may request a copy of your data or ask us to correct or delete it. Contact us at the address below and we will respond within the time required by applicable law.</p>
 
       <h2>5. Children's Privacy</h2>
-      <p>AZO is rated 13+. We do not knowingly collect information from users under 13. If we learn we've collected data from a child under 13, we will delete it promptly. Parents can contact privacy@azo.app for concerns.</p>
+      <p>AZO is rated 13+ and is not directed at children under 13. We ask for your date of birth at sign-up and do not permit accounts for users under 13. If we learn that we have collected information from a child under 13, we will delete it promptly.</p>
+      <p>Parents or guardians with concerns can contact us at the address below.</p>
 
       <h2>6. Data Retention</h2>
-      <p>We retain your data as long as your account is active. When you delete your account: profile, battles, comments, and votes are permanently deleted within 30 days. Purchase and tax records are retained for 7 years for legal/tax compliance.</p>
+      <p>We keep your information for as long as your account is active.</p>
+      <p>When you delete your account, your profile, battles, comments, votes, and follows are permanently removed within 30 days. Any unused Sparks are forfeited and cannot be refunded or restored.</p>
+      <p>Purchase records are kept for up to 7 years where required for tax, accounting, and legal compliance. These records are kept separately from your profile and are not used to identify you within the app.</p>
 
       <h2>7. Security</h2>
-      <p>We use industry-standard encryption (TLS/SSL) for data in transit and at rest. Passwords are hashed with bcrypt. Payment data is handled by PCI-compliant providers (Apple, Google, Stripe).</p>
+      <p>Data is encrypted in transit using TLS and encrypted at rest by our database provider. Passwords are stored using industry-standard hashing and are never readable by us. Access to production data is restricted.</p>
+      <p>No system is perfectly secure. If we become aware of a breach affecting your information, we will notify you as required by law.</p>
 
-      <h2>8. Changes to This Policy</h2>
-      <p>We may update this Privacy Policy from time to time. We'll notify users of material changes via in-app notification or email. Continued use of AZO after changes means you accept the updated policy.</p>
+      <h2>8. International Users</h2>
+      <p>AZO is operated from the United States, and your information is processed and stored there. If you use AZO from outside the United States, you understand that your information will be transferred to and handled in the United States, where data protection laws may differ from those in your country.</p>
 
-      <h2>9. Contact Us</h2>
+      <h2>9. Future Features</h2>
+      <p>We are considering a program that would let creators earn Sparks from activity on the battles they create. <strong>This feature does not currently exist in AZO.</strong> If we launch it, and if it ever involves payments or tax information, we will update this Privacy Policy and notify users before collecting any additional information.</p>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. If we make material changes, we will notify users in the app or by email. The "Last Updated" date at the top of this page always reflects the current version. Continued use of AZO after a change means you accept the updated policy.</p>
+
+      <h2>11. Contact Us</h2>
       <div class="contact">
-        For any privacy questions or requests:<br>
-        <a href="mailto:privacy@azo.app">privacy@azo.app</a>
+        Privacy questions, data requests, or concerns:<br>
+        <a href="mailto:support@azobattles.app">support@azobattles.app</a>
       </div>
     </div>
 
